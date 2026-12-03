@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A blog article about web development">
+    <title>My Tech Blog - HTML5</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.7;
+        }
+
+        /* Page Header */
+        body > header {
+            background-color: #172554;
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        /* Main Layout */
+        main {
+            display: flex;
+            gap: 25px;
+            padding: 30px;
+            max-width: 1200px;
+            margin: auto;
+            align-items: flex-start;
+        }
+
+        article {
+            background-color: white;
+            padding: 25px;
+            border-radius: 10px;
+            flex: 3;
+        }
+
+        article header {
+            background-color: white;
+            color: #333;
+            text-align: left;
+            padding: 0;
+        }
+
+        article h2 {
+            color: #172554;
+        }
+
+        /* Figure */
+        figure {
+            margin: 25px 0;
+            text-align: center;
+        }
+
+        figure img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+        }
+
+        figcaption {
+            color: #666;
+            margin-top: 10px;
+        }
+
+        /* Video */
+        iframe {
+            max-width: 100%;
+            margin-top: 15px;
+        }
+
+        /* Sidebar */
+        aside {
+            background-color: white;
+            padding: 25px;
+            border-radius: 10px;
+            flex: 1;
+        }
+
+        aside h3 {
+            color: #172554;
+        }
+
+        aside a {
+            color: #2563eb;
+            text-decoration: none;
+        }
+
+        aside li {
+            margin-bottom: 10px;
+        }
+
+        /* Footer */
+        body > footer {
+            background-color: #172554;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 20px;
+        }
+
+        footer a {
+            color: #38bdf8;
+        }
+
+        address {
+            font-style: normal;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            main {
+                flex-direction: column;
+                padding: 15px;
+            }
+
+            article, aside {
+                width: 100%;
+            }
+
+            iframe {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- TODO 1 & 2: PAGE HEADER WITH NAVIGATION -->
+
+    <header>
+        <h1>My Tech Blog</h1>
+
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Articles</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- TODO 3: MAIN CONTENT WITH ARTICLE -->
+
+    <main>
+
+        <article>
+
+            <header>
+                <h2>Getting Started with HTML5</h2>
+
+                <p>
+                    By <strong>إسراء مرعي مصلح</strong> |
+                    <time datetime="2026-12-03">
+                        December 3, 2026
+                    </time>
+                </p>
+            </header>
+
+            <!-- Article Content -->
+
+            <p>
+                HTML5 is the standard language used to create
+                modern web pages. It helps developers organize
+                content and build websites easily.
+            </p>
+
+            <h3>What is HTML5?</h3>
+
+            <p>
+                HTML5 is an important technology in web development.
+                It provides many elements that help structure
+                websites and display text, images, and videos.
+            </p>
+
+            <p>
+                Learning HTML is the first step for anyone who
+                wants to become a web developer.
+            </p>
+
+            <!-- TODO 4: FIGURE WITH IMAGE -->
+
+            <figure>
+                <img
+                    src="https://via.placeholder.com/600x300"
+                    alt="HTML5 web development image"
+                    width="600"
+                >
+
+                <figcaption>
+                    HTML5 is used to build modern websites.
+                </figcaption>
+            </figure>
+
+            <h3>Why Learn HTML?</h3>
+
+            <p>
+                HTML is easy to learn and provides the foundation
+                for creating websites. It works together with CSS
+                and JavaScript to build interactive web pages.
+            </p>
+
+            <p>
+                By practicing HTML regularly, you can improve
+                your skills and create your own web projects.
+            </p>
+
+            <!-- TODO 6: YOUTUBE VIDEO -->
+
+            <h3>HTML Video Tutorial</h3>
+
+            <iframe
+                width="560"
+                height="315"
+                src="https://www.youtube.com/embed/UB1O30fR-EE"
+                title="HTML Tutorial Video"
+                frameborder="0"
+                allowfullscreen>
+            </iframe>
+
+        </article>
+
+        <!-- TODO 5: SIDEBAR -->
+
+        <aside>
+
+            <h3>Related Articles</h3>
+
+            <ul>
+                <li>
+                    <a href="#">CSS Flexbox Guide</a>
+                </li>
+
+                <li>
+                    <a href="#">JavaScript Basics</a>
+                </li>
+
+                <li>
+                    <a href="#">Responsive Design</a>
+                </li>
+
+                <li>
+                    <a href="#">Introduction to CSS Grid</a>
+                </li>
+            </ul>
+
+            <h3>About the Author</h3>
+
+            <p>
+                إسراء مرعي مصلح is a web development student
+                interested in HTML, CSS, programming,
+                and modern website design.
+            </p>
+
+        </aside>
+
+    </main>
+
+    <!-- TODO 7: PAGE FOOTER -->
+
+    <footer>
+
+        <address>
+            Contact:
+            <a href="mailto:info@myblog.com">
+                info@myblog.com
+            </a>
+        </address>
+
+        <p>
+            &copy; 2026 My Tech Blog.
+            All rights reserved.
+        </p>
+
+    </footer>
+
+</body>
+</html>
